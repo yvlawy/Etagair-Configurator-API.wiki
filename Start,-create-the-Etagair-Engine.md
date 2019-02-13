@@ -14,8 +14,8 @@ In the program, include these using:
 
 ### Create the engine and the database
 These lines of code create the engine object. The init method create the database or use the existing one.
-The data are saved by LiteDB, a lightweight embedded .NET NoSQL document store in a single datafile.
-The datafile name is Etagair.db and is saved in path provided to the engine.
+The data are saved by LiteDB, a lightweight embedded .NET NoSQL document stored in a single datafile.
+The datafile name is Etagair.db and is saved in the path provided to the engine.
 
 ```csharp
   EtagairEngine engine = new EtagairEngine();
@@ -34,11 +34,12 @@ The datafile name is Etagair.db and is saved in path provided to the engine.
   Console.WriteLine("Db initialized with success.");
 ```
 If an error occurs during this stage, possible causes are:
+
 -the path is wrong,
 
 -Unable to read into the path,
 
--Internal error, the LiteDB library is not present or corrupted.
+-Internal error, the LiteDB library is not present.
 
 To have more information on the error, read the LastErrorMsg engine property:
 
