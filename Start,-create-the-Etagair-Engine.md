@@ -48,5 +48,5 @@ To have more information on the error, read the LastErrorMsg engine property:
   /// <summary>
   /// The last error message occurs in the engine/core.
   /// </summary>
-  EtagairEngine engine = new EtagairEngine();
+  public string LastErrorMsg { get; private set; }
 ```
