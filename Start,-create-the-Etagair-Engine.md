@@ -1,8 +1,8 @@
-## Create a application
-### Starting
+### Create a application
 Create a C# application based on .NET Standard 2.0.
 
-In the IDE, import the Nuget package: Etagair, click on xx to see the package.
+In the IDE, import the Nuget package: Etagair, on the default package source: nuget.org.
+Click on the Include Prerelease checkbox to see the package (because its an alpha version).
 
 ### Include using
 In the program, include these using:
@@ -41,7 +41,7 @@ If an error occurs during this stage, possible causes are:
 
 -Internal error, the LiteDB library is not present.
 
-To have more information on the error (return the raw exception text), read the LastErrorMsg engine property:
+To have more information on the error, read the LastErrorMsg engine property:
 
 ```csharp
 
@@ -50,3 +50,6 @@ To have more information on the error (return the raw exception text), read the 
   /// </summary>
   public string LastErrorMsg { get; private set; }
 ```
+
+This property return the raw text exception if an error occurs.
+
