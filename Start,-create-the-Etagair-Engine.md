@@ -41,7 +41,7 @@ If an error occurs during this stage, possible causes are:
 
 -Internal error, the LiteDB library is not present.
 
-To have more information on the error, read the LastErrorMsg engine property:
+To have more information on the error (return the raw exception text), read the LastErrorMsg engine property:
 
 ```csharp
 
