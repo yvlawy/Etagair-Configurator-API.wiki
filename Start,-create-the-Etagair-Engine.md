@@ -1,0 +1,51 @@
+## Create a application
+### Starting
+Create a C# application based on .NET Standard 2.0.
+
+In the IDE, import the Nuget package: Etagair, click on xx to see the package.
+
+### Include using
+In the program, include these using:
+
+```csharp
+  using Etagair.Core.System;
+  using Etagair.Engine;
+```
+
+### Create the engine and the database
+These lines of code create the engine object. The init method create the database or use the existing one.
+The data are saved by LiteDB, a lightweight embedded .NET NoSQL document store in a single datafile.
+The datafile name is Etagair.db and is saved in path provided to the engine.
+
+```csharp
+  EtagairEngine engine = new EtagairEngine();
+
+  // the path must exists, location where to put the database file
+  string dbPath = @".\Data\";
+
+  // create the database or reuse the existing one
+  if (!engine.Init(dbPath))
+  {
+    Console.WriteLine("Db initialization Failed: path is wrong,...");
+    return;
+  }
+
+  // the database is created or reused and opened, ready to the execution
+  Console.WriteLine("Db initialized with success.");
+```
+If an error occurs during this stage, possible causes are:
+-the path is wrong,
+
+-Unable to read into the path,
+
+-Internal error, the LiteDB library is not present or corrupted.
+
+To have more information on the error, read the LastErrorMsg engine property:
+
+```csharp
+
+  /// <summary>
+  /// The last error message occurs in the engine/core.
+  /// </summary>
+  EtagairEngine engine = new EtagairEngine();
+```
