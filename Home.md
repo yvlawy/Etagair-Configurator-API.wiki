@@ -3,13 +3,15 @@
 ## User Guide
 [1. Start, Create the Engine](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Start,-create-the-Etagair-Engine)
 
-[2. Create a folder with an entity]
+[2. String or TextCode property key]
 
-[3. Search an entity, based on the name property]
+[3. Create a folder with an entity]
 
 [4. Manage languages and text translation]
 
-[5. String or TextCode property key]
+[5. Search an entity, based on the name property]
+
+[6. Create an entity based on a template]
 
 
 ## Technical informations
