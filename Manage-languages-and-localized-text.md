@@ -32,6 +32,9 @@ tcValueToshiba  "Laptop...   "Ordinateur...
 
 ### Example, the code:
 ```csharp
+// create and init the engine...
+// (see related section)
+
 //----set defined (activate) language codes in the application
 engine.Editor.DefineLanguage(LanguageCode.en);
 engine.Editor.DefineLanguage(LanguageCode.fr);
