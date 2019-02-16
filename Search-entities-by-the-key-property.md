@@ -7,22 +7,20 @@ Search entities having a property key equals to 'Name'.
 
 Two entities will be selected by the search.
 
+```csharp
 computers\
   E: Name=Toshiba   Ok, selected
-
   E: Name=Dell      Ok, selected
-
   E: Company=HP     --NOT selected
+```
 
 -------output:
-
+```csharp
 Db initialized with success.
-
 -Search result: nb= 2
-
 Ent, id: 5c6822abdd125603e885d8d4
-
 Ent, id: 5c6822c1dd125603e885d8d6
+```
 
 ### The source code
 
