@@ -18,4 +18,4 @@ PropertyGroup value is a list of property childs (final or group again and again
  
 [1. Create a folder within an entity](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Create-a-folder-within-an-entity)
 
-[2. Create an entity with a property group]
+[2. Create an entity with a property group](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Create-an-entity-with-a-property-group)
