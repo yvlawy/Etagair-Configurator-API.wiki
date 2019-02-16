@@ -9,9 +9,9 @@ Two entities will be selected by the search.
 
 ```csharp
 computers\
-  E: Name=Toshiba   Ok, selected
-  E: Name=Dell      Ok, selected
-  E: Company=HP     --NOT selected
+  E: "Name"= "Toshiba"   Ok, selected
+  E: "Name"= "Dell"      Ok, selected
+  E: "Company"= "HP"     --NOT selected
 ```
 
 -------output:
