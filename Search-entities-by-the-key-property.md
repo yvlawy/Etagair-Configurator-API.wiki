@@ -8,7 +8,7 @@ Search entities having a property key equals to 'Name'.
 Two entities will be selected by the search.
 
 ```csharp
-computers\
+F: computers\
   E: "Name"= "Toshiba"   Ok, selected
   E: "Name"= "Dell"      Ok, selected
   E: "Company"= "HP"     --NOT selected
