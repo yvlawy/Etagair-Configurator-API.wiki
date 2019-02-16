@@ -7,9 +7,7 @@
 
 [3. Search entities, based on the name property](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Search-entities-by-the-key-property)
 
-[4. String or TextCode property key]
-
-[5. Manage languages and text translation]
+[4. Manage languages and localized text](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Manage-languages-and-localized-text)
 
 
 [6. Create an entity based on a template]
