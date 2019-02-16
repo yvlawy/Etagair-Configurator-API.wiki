@@ -1,8 +1,10 @@
 ### Description
 Search all entities by the key property.
+
 Create three entities, two entities have a key named 'Name', the last one has a key named 'Company'.
 
 Search entities having a property key equals to 'Name'.
+
 Two entities will be selected by the search.
 
 computers\
