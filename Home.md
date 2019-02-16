@@ -3,7 +3,7 @@
 ## User Guide
 [1. Start, Create the Engine](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Start,-create-the-Etagair-Engine)
 
-[2. Create a folder with an entity]
+[2. Create a folder within an entity](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Create-a-folder-within-an-entity)
 
 [3. String or TextCode property key]
 
