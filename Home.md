@@ -5,11 +5,12 @@
 
 [2. Create a folder within an entity](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Create-a-folder-within-an-entity)
 
-[3. String or TextCode property key]
+[3. Search an entity, based on the name property]
 
-[4. Manage languages and text translation]
+[4. String or TextCode property key]
 
-[5. Search an entity, based on the name property]
+[5. Manage languages and text translation]
+
 
 [6. Create an entity based on a template]
 
