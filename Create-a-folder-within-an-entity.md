@@ -10,8 +10,8 @@ F:computers\
 ```
 The Code:
 ```csharp
-// create the engine...
-EtagairEngine engine = CreateEngine();
+EtagairEngine engine;
+// create and init the engine...
 
 // create a folder, under the root
 Folder foldComputers = engine.Editor.CreateFolder(null, "computers");
