@@ -5,7 +5,7 @@
 
 [2. Data Model: Folder, Entity and Property](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Data-Model:-Folder,-Entity,-property)
 
-[3. Search entities, based on the name property](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Search-entities-by-the-key-property)
+[3. Search entities by Criteria](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Search-entities-by-criteria)
 
 [4. Manage languages and localized text](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Manage-languages-and-localized-text)
 
