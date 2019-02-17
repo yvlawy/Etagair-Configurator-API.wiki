@@ -1,12 +1,16 @@
 ### Principles
 
-The Etagair software provide search mechanism to find entities by properties criteria.
+The Etagair software provides a search mechanism to find entities by properties criteria.
 
-For now, it's only possible to search entities by one criterion defined on the property key.
+#### Search criteria
 
-This criterion is property key text content equals to. 
+For now, it's only possible to search entities by a single criterion.
+
+This criterion type is property key text content equals to. 
 
 For example, returns all entities having a property key equals to "Name".
+
+#### Source folder
 
 todo: source folders
 
