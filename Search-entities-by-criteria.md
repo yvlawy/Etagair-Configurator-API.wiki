@@ -2,4 +2,4 @@
 
 ### Examples
 
-https://github.com/yvlawy/Etagair-Configurator-API/wiki/Search-entities-by-the-key-property
+[3. Search entities by the key property](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Search-entities-by-the-key-property)
