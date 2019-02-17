@@ -18,14 +18,23 @@ todo: source folders
 
 There are five part to define, execute a search and then analyze the result.
 
-1. Create the search:
+1. Create a search:
 
 ```csharp
 // define the search, provide a name
 SearchEntity searchEntities = engine.Searcher.CreateSearchEntity("EntitiesHavingPropName");
 ```
-2.todo:
+2. Add sources folders:
+todo
 
+3. Configure the search criteria:
+todo
+
+4. Execute the search:
+todo
+
+5. Get search result: a list of entities
+todo
 
 ## Code Examples
 
