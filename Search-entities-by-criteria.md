@@ -14,6 +14,19 @@ For example, returns all entities having a property key equals to "Name".
 
 todo: source folders
 
-## Examples
+## Code to create a search
+
+There are five part to define, execute a search and then analyze the result.
+
+1. Create the search:
+
+```csharp
+// define the search, provide a name
+SearchEntity searchEntities = engine.Searcher.CreateSearchEntity("EntitiesHavingPropName");
+```
+2.todo:
+
+
+## Code Examples
 
 [3. Search entities by the key property](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Search-entities-by-the-key-property)
