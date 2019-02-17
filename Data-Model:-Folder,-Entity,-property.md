@@ -15,6 +15,7 @@ A final property has one value. This value can be a string, a TextCode (more typ
 
 PropertyGroup value is a list of property childs (final or group again and again).
 
+### Code samples
  
 [1. Create a folder within an entity](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Create-a-folder-within-an-entity)
 
