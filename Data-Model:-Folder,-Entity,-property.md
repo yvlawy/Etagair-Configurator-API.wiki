@@ -24,6 +24,15 @@ You are free to organize yours data as you want.
 
 A good practise is to put all templates in a special folder you create first.
 
+```json
+data:
+  F: Objects\
+    E: MyEntity
+
+  F: Templates\
+    TE: MyEntityTempl
+```
+
 ### Code samples
  
 [1. Create a folder within an entity](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Create-a-folder-within-an-entity)
