@@ -3,11 +3,21 @@ The source code below shows how to scan all entities and folders.
 
 These objects are present under the root folder.
 
-## Code example
+## Example
+
+### Data
+These data were created before scanning: One folder containing three entities.
+
+```json
+  F:computers\
+    E: Name=Toshiba   
+    E: Name=Dell      
+    E: Company=HP     
+```
+
+### Code example
 
 ```csharp
-  // Create some content ... 
-
   //==== scan all entities and folders
   Folder rootFolder = engine.Editor.GetRootFolder();
   DisplayAllObjects(engine, rootFolder,0);
@@ -46,5 +56,17 @@ private void DisplayAllObjects(EtagairEngine engine, Folder folderParent, int de
   }
 }
 ```
+### Console Output 
+
+```json
+-Fold, id: 5c718278032e1803e8d7fce6, Name: computers, Child count: 3
+  -Ent, id: 5c718278032e1803e8d7fce7
+     prop count: 2
+  -Ent, id: 5c718278032e1803e8d7fce9
+     prop count: 2
+  -Ent, id: 5c718278032e1803e8d7fceb
+     prop count: 2
+```
+
 
 
