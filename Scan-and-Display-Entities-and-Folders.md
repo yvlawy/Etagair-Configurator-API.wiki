@@ -51,6 +51,7 @@ private void DisplayAllObjects(EtagairEngine engine, Folder folderParent, int de
        // load the entity
        Console.WriteLine(indent + "-Fold, id: " + obj.Key + ", Name: " + folder.Name + ", Child count: " + folder.ListChildId.Count);
 
+       // displays childs objects of this folder
        DisplayAllObjects(engine, folder, depth+1);
      }
   }
