@@ -15,6 +15,15 @@ A final property has one value. This value can be a string, a TextCode (more typ
 
 PropertyGroup value is a list of property childs (final or group again and again).
 
+Other concept is Entity Template. See the related topic (coming soon).
+
+### Data organization
+All data are saved in the root folder: entities, subfolders and entities Template.
+
+You are free to organize yours data as you want.
+
+A good practise is to put all templates in a special folder you create first.
+
 ### Code samples
  
 [1. Create a folder within an entity](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Create-a-folder-within-an-entity)
