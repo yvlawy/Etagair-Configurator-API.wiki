@@ -8,14 +8,10 @@ The first step is to define where and how to search entities. The search can be 
 
 There are three possibilities:
 
--All:  Scan all entities, from the root folder and go Inside child folders.
--RootOnly: Scan entities from the root folder. Don't go Inside child folders.
--Defined:   Defined a list of source folders and specify to go or not Inside child folders.
+* All:      Scan all entities, from the root folder and go Inside child folders.
+* RootOnly: Scan entities from the root folder. Don't go Inside child folders.
+* Defined:  Defined a list of source folders and specify to go or not Inside child folders.
 
-As Kanye West said:
-
-> We're living the future so
-> the present is our past.
 
 ### Search criteria
 
