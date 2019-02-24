@@ -56,7 +56,6 @@ engine.Searcher.AddSourceFolder(searchEntities, foldComputers, true);
 
 //--Add criteria: (a boolean expression)
 SearchPropCriterionKeyText criterion = engine.Searcher.AddCritPropKeyText(searchEntities, "Name");
-criterion.TextMatch = CritOptionTextMatch.TextMatchExact;
 criterion.PropKeyTextType = CritOptionPropKeyTextType.AllKeyType;
 
 //==== execute the search, get the result: list of found entities
