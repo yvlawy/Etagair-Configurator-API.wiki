@@ -1,6 +1,21 @@
 ## Principles
 
-The Etagair software provides a search mechanism to find entities by properties criteria.
+The Etagair software provides a search mechanism to search and find entities by properties criteria. The search can be done in one or more defined source folders.
+
+### Source folders scope
+
+The first step is to define where and how to search entities. The search can be done in all entities from the root folder, or in one or more defined source folders.
+
+There are three possibilities:
+
+-All:  Scan all entities, from the root folder and go Inside child folders.
+-RootOnly: Scan entities from the root folder. Don't go Inside child folders.
+-Defined:   Defined a list of source folders and specify to go or not Inside child folders.
+
+As Kanye West said:
+
+> We're living the future so
+> the present is our past.
 
 ### Search criteria
 
@@ -10,9 +25,6 @@ This criterion type is property key text content equals to.
 
 For example, returns all entities having a property key equals to "Name".
 
-### Source folder
-
-todo: source folders
 
 ## Code to create a search
 
