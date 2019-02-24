@@ -33,6 +33,8 @@ Define the folder where to put the entity and then process the template.
 
 Example: Create an entity based on the previous defined template.
 
+!! This part will be refactored to be simplified !!
+
 ```csharp
 //--1.Start/Init create
 EntityTemplToInst templToInst = engine.ProcessTempl.StartCreateEntity(templComputer);
@@ -44,6 +46,8 @@ engine.ProcessTempl.CreateEntity(templToInst);
 ### 4. Check the state
 
 The template processing set a state to know if the creation of the entiy base don the template finished with success. 
+
+todo: coming soon...
 
 ```csharp
 ```
