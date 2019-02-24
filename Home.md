@@ -10,7 +10,7 @@
 [4. Manage languages and localized text](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Manage-languages-and-localized-text)
 
 
-[6. Create an entity based on a template]
+[5. Entity Template](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Entity-template)
 
 
 ## Technical informations
