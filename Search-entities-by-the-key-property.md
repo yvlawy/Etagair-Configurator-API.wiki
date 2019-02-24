@@ -49,10 +49,9 @@ engine.Editor.CreateProperty(HPCoreI7, "Company", "HP Core i7");
 engine.Editor.CreateProperty(HPCoreI7, "TradeMark", "HP");
 
 //==== define the search: from the root folder, select all entities having a key prop called 'Name'
-SearchEntity searchEntities = engine.Searcher.CreateSearchEntity("EntitiesHavingPropName");
+SearchEntity searchEntities = engine.Searcher.CreateSearchEntity(SearchFolderScope.Defined);
 
 //--Add sources folders, set option: go inside folders childs
-// (only one for now is managed!!)
 engine.Searcher.AddSourceFolder(searchEntities, foldComputers, true);
 
 //--Add criteria: (a boolean expression)
