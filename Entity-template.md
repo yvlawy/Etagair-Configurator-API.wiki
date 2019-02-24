@@ -5,9 +5,11 @@ The Etagair engine offers the possibility to create entity based on a Template.
 Create an entity template with properties.
 Then process this template and create an entity.
 
-### Process
+It's possible to use rules to define more complex situation, for example: set a property value when instantiate an entity.
 
-1. Create an entity template.
+## Process
+
+### 1. Create an entity template.
 
 Example: create an entity Template named TemplComputer.
 
@@ -16,16 +18,16 @@ Example: create an entity Template named TemplComputer.
 EntityTempl templComputer = engine.EditorTempl.CreateEntityTempl("TemplComputer");
 ```
 
-2. Add Properties to the entity template
+### 2. Add Properties to the entity template
 
 Example: Add one property: key and value are type string.
 
 ```csharp
-            // add property to the template, Key=Type, Value=Computer
-            engine.EditorTempl.CreatePropTempl(templComputer, "Type", "Computer");
+// add property to the template, Key=Type, Value=Computer
+engine.EditorTempl.CreatePropTempl(templComputer, "Type", "Computer");
 ```
 
-3. Create an entity based on the template
+### 3. Create an entity based on the template
 
 Define the folder where to put the entity and then process the template.
 
@@ -39,7 +41,9 @@ EntityTemplToInst templToInst = engine.ProcessTempl.StartCreateEntity(templCompu
 engine.ProcessTempl.CreateEntity(templToInst);
 ```
 
-4. Check the state
+### 4. Check the state
+
+The template processing set a state to know if the creation of the entiy base don the template finished with success. 
 
 ```csharp
 ```
