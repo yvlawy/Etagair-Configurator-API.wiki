@@ -2,15 +2,6 @@
 
 The Etagair software provides a search mechanism to search and find entities by properties criteria. The search can be done in one or more defined source folders.
 
-### Search criteria
-
-For now, it's only possible to search entities by a single criterion.
-
-This criterion type is property key text content equals to. 
-
-For example, returns all entities having a property key equals to "Name".
-
-
 ### Source folders scope
 
 The first step is to define where and how to search entities. The search can be done in all entities from the root folder, or in one or more defined source folders.
@@ -21,7 +12,41 @@ There are three possibilities:
 * **RootOnly**: Scan entities from the root folder. Don't go Inside child folders.
 * **Defined**:  Defined a list of source folders and specify to go or not Inside child folders.
 
+Example:
 
+```csharp
+// search in all entities, from the root folder and also Inside child folders 
+SearchEntity searchEntities = core.Searcher.CreateSearchEntity(SearchFolderScope.All);
+```
+
+### Search criteria
+
+For now, it's only possible to search entities by a single criterion,
+(no boolean expression of several criterion is possible).
+
+And also, there is only one criterion type for now:
+Property key text equals to. 
+
+
+#### Property key text equals to
+
+This criterion compare the property key text to a defined text.
+
+For example, returns all entities having a property key equals to "Name".
+
+```csharp
+SearchPropCriterionKeyText criterion = core.Searcher.AddCritPropKeyText(searchEntities, "Name");
+criterion.PropKeyTextType = CritOptionPropKeyTextType.AllKeyType;
+criterion.TextMatch = CritOptionTextMatch.TextMatchExact;
+```
+
+It's possible to configure this criterion:
+
+* PropKeyTextType : Do compare depending on the property key type: string, TextCode
+ * AllKeyType: Compare Always, the key can be a string or a textCode.
+ * KeyStringOnly: Compare only if the property key is a string.
+ * TextCodeOnly:  Compare only if the property key is a TextCode.
+ 
 
 ## Search stages list
 
