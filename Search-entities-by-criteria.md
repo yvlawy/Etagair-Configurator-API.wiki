@@ -50,43 +50,42 @@ criterion.TextSensitive = CritOptionTextSensitive.No;
 
 It's possible to configure this criterion:
 
-* PropKeyTextType : Do compare depending on the property key type: string, TextCode
+* **PropKeyTextType** : Do compare depending on the property key type: string, TextCode
   * AllKeyType: Compare Always, the key can be a string or a textCode.
   * KeyStringOnly: Compare only if the property key is a string.
   * TextCodeOnly:  Compare only if the property key is a TextCode.
  
-* TextSensitive : Define if the comparison is case sensitive or not.
+* **TextSensitive** : Define if the comparison is case sensitive or not.
   * Yes: The comparison is case sensitive
   * No: The comparison is not case sensitive.
   
+## Execute the search and get the result
 
-## Search stages list
-
-There are five part to define, execute a search and then analyze the result.
-
-1. Create a search, define source folder scope.
-
-Set the scope: Search from the root folder or from defined source folder.
-
-
-2. Add sources folders, if needed.
-
-If the Defined strategy is chosen, add source folder, one by one. For each set to or not Inside child folders.
-
-
-3. Configure the search criteria.
-
-For now, only one criterion is available: property key text equals.
-Use it and configure it.
-
-
-4. Execute the search.
-
+After defined and configured the search, execute it.
 The search execution will retrieve all entities Matching the criteria.
 
-5. Get search result: a list of entities.
+```csharp
+SearchEntityResult result = core.Searcher.ExecSearchEntity(searchEntities);
+```
 
-Use entities results.
+The execution is synchronous, it could take times to finished.
+
+Then get the result: a list of entities.
+
+```csharp
+// displays found entities
+Console.WriteLine("-Search result: nb=" + result.ListEntityId.Count);
+foreach (string entityId in result.ListEntityId)
+{
+  // load the entity
+  Console.WriteLine("Ent, id: " + entityId);
+
+  // load the entity and display it
+  Entity entity = engine.Searcher.FindEntityById(entityId);
+  // display the properties of the entity....
+}
+```
+
 
 ## Code Examples
 
