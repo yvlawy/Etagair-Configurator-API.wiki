@@ -70,14 +70,15 @@ SearchEntityResult result = core.Searcher.ExecSearchEntity(searchEntities);
 
 The execution is synchronous, it could take times to finished.
 
-Then get the result: a list of entities.
+Then get the result: the list of id of entities Matching the search criteria.
+Scan this list, load each entity and displays it.
 
 ```csharp
 // displays found entities
 Console.WriteLine("-Search result: nb=" + result.ListEntityId.Count);
 foreach (string entityId in result.ListEntityId)
 {
-  // load the entity
+  // displays the entity id
   Console.WriteLine("Ent, id: " + entityId);
 
   // load the entity and display it
