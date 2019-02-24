@@ -12,11 +12,19 @@ There are three possibilities:
 * **RootOnly**: Scan entities from the root folder. Don't go Inside child folders.
 * **Defined**:  Defined a list of source folders and specify to go or not Inside child folders.
 
-Example:
-
+Example 1:
 ```csharp
 // search in all entities, from the root folder and also Inside child folders 
 SearchEntity searchEntities = core.Searcher.CreateSearchEntity(SearchFolderScope.All);
+```
+
+Example 2:
+```csharp
+// search entities from defined source folders
+SearchEntity searchEntities = core.Searcher.CreateSearchEntity(SearchFolderScope.Defined);
+
+// search in the folder foldComputers, go Inside sub-folders
+core.Searcher.AddSourceFolder(searchEntities, foldComputers, true);
 ```
 
 ### Search criteria
@@ -37,16 +45,20 @@ For example, returns all entities having a property key equals to "Name".
 ```csharp
 SearchPropCriterionKeyText criterion = core.Searcher.AddCritPropKeyText(searchEntities, "Name");
 criterion.PropKeyTextType = CritOptionPropKeyTextType.AllKeyType;
-criterion.TextMatch = CritOptionTextMatch.TextMatchExact;
+criterion.TextSensitive = CritOptionTextSensitive.No;
 ```
 
 It's possible to configure this criterion:
 
 * PropKeyTextType : Do compare depending on the property key type: string, TextCode
- * AllKeyType: Compare Always, the key can be a string or a textCode.
- * KeyStringOnly: Compare only if the property key is a string.
- * TextCodeOnly:  Compare only if the property key is a TextCode.
+  * AllKeyType: Compare Always, the key can be a string or a textCode.
+  * KeyStringOnly: Compare only if the property key is a string.
+  * TextCodeOnly:  Compare only if the property key is a TextCode.
  
+* TextSensitive : Define if the comparison is case sensitive or not.
+  * Yes: The comparison is case sensitive
+  * No: The comparison is not case sensitive.
+  
 
 ## Search stages list
 
