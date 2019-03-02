@@ -37,6 +37,10 @@ Example: Add one property: key and value are type string.
 engine.EditorTempl.CreatePropTempl(templComputer, "Type", "Computer");
 ```
 
+The property key Template can be a string or a TextCode. 
+
+The property value Template can be a string or a TextCod (more type will be Added in future versions).
+
 ### 3. Create an entity based on the template
 
 Define the folder where to put the entity and then process the Template. If not set, it's the default root folder.
