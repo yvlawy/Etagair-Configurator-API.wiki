@@ -90,4 +90,4 @@ foreach (string entityId in result.ListEntityId)
 
 ## Code Examples
 
-[3. Search entities by the key property](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Search-entities-by-the-key-property)
+[1. Search entities by the key property](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Search-entities-by-the-key-property)
