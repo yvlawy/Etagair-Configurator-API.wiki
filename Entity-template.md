@@ -14,11 +14,11 @@ Create an entity having one property.
 ```
 #--The entity Template:
 ET: "TemplComputer"
-  P: K=Type, V=Computer
+  P: K="Type", V="Computer"
 
 #--Instantiate the Template to en entity:
 E:
-  P: K=Type, V=Computer
+  P: K="Type", V="Computer"
 ```
 
 ### Create an entity with rule
@@ -30,13 +30,14 @@ The property value to set is defined with a rule. The property value provided wi
 ```
 #--The entity Template:
 ET: "TemplComputer"
-  P: K=Type, V=RULE:ToSet
+  P: K="Type", V=RULE:ToSet
 
 #--Instantiate the Template to en entity:
-Need to provide the property value text just before create the entity.
+Need to provide the property value text just before create the entity (by an action).
+V=ACTION:SetTo="Computer"
 
 E:
-  P: K=Type, V=Computer
+  P: K="Type", V="Computer"
 ```
 
 ## The basic Process, Sample
