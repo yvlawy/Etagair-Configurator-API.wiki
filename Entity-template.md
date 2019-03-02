@@ -87,4 +87,7 @@ The template processing set a state to know if the creation of the entity based 
 Console.WriteLine("  State: " + templToInst.State.ToString());
 ```
 
+## Code Examples
+
+[3. Create an entitybased on a template](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Create-an-entity-based-on-a-template)
 
