@@ -11,7 +11,17 @@ It's possible to use rules to define more complex situation, for example: set a 
 
 ### 1. Create an entity template.
 
-Example: create an entity Template named TemplComputer.
+Example: create an entity Template named TemplComputer having one property.
+```
+#--The entity Template:
+ET: "TemplComputer"
+  P: K=Type, V=Computer
+
+#--Instantiate the Template to en entity:
+E:
+  P: K=Type, V=Computer
+```
+
 
 ```csharp
 // create an entity template to instantiate
