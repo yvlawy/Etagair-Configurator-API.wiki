@@ -7,7 +7,7 @@ Then process this template and create an entity.
 
 It's possible to use rules to define more complex situation, for example: set a property value when instantiate an entity.
 
-## Process
+## The basic Process, Sample
 
 ### 1. Create an entity template.
 
@@ -29,27 +29,25 @@ engine.EditorTempl.CreatePropTempl(templComputer, "Type", "Computer");
 
 ### 3. Create an entity based on the template
 
-Define the folder where to put the entity and then process the template.
+Define the folder where to put the entity and then process the Template. If not set, it's the default root folder.
+
+The creation process return a special object: EntityTemplToInst which contains many informations like the created entity and a result state. 
 
 Example: Create an entity based on the previous defined template.
 
-!! This part will be refactored to be simplified !!
-
 ```csharp
-//--1.Start/Init create
-EntityTemplToInst templToInst = engine.ProcessTempl.StartCreateEntity(templComputer);
-
-//--2.Create the entity
-engine.ProcessTempl.CreateEntity(templToInst);
+//--Instanciate the template, create an entity, under the root folder
+EntityTemplToInst templToInst = engine.ProcessTempl.CreateEntity(templComputer);
 ```
 
-### 4. Check the state
+### 4. Check the result state 
 
-The template processing set a state to know if the creation of the entiy base don the template finished with success. 
+The template processing set a state to know if the creation of the entity based on the template finished with success. 
 
-todo: coming soon...
 
 ```csharp
+// should return: Success
+Console.WriteLine("  State: " + templToInst.State.ToString());
 ```
 
 
