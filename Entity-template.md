@@ -89,5 +89,6 @@ Console.WriteLine("  State: " + templToInst.State.ToString());
 
 ## Code Examples
 
-[3. Create an entitybased on a template](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Create-an-entity-based-on-a-template)
+[1. Create an entity based on a template](https://github.com/yvlawy/Etagair-Configurator-API/wiki/Create-an-entity-based-on-a-template)
 
+[2. Create an entity based on a template with a rule]
