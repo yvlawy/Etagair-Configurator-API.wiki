@@ -7,11 +7,10 @@ Then process this template and create an entity.
 
 It's possible to use rules to define more complex situation, for example: set a property value when instantiate an entity.
 
-## The basic Process, Sample
+### Basic case: Create an entity
 
-### 1. Create an entity template.
+Create an entity having one property.
 
-Example: create an entity Template named TemplComputer having one property.
 ```
 #--The entity Template:
 ET: "TemplComputer"
@@ -22,6 +21,29 @@ E:
   P: K=Type, V=Computer
 ```
 
+### Create an entity with rule
+
+Create an entity having one property.  The value of the property will be set at the last time, when the entity will be created.
+
+The property value to set is defined with a rule. The property value provided will be done with an action corresponding to the rule.
+
+```
+#--The entity Template:
+ET: "TemplComputer"
+  P: K=Type, V=RULE:ToSet
+
+#--Instantiate the Template to en entity:
+Need to provide the property value text just before create the entity.
+
+E:
+  P: K=Type, V=Computer
+```
+
+## The basic Process, Sample
+
+### 1. Create an entity template.
+
+Example: create an entity Template named TemplComputer having one property.
 
 ```csharp
 // create an entity template to instantiate
