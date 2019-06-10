@@ -11,7 +11,7 @@ Property key type can be a string or a TextCode to have localized text.
 
 Property can be a final property or a property group.
 
-A final property has one value. This value can be: TextCode, stirng, double, int, bool, (more type will be Added later).
+A final property has one value. This value can be: TextCode, string, double, int, bool, (more type will be Added later).
 
 PropertyGroup value is a list of property childs (final or group again and again).
 
