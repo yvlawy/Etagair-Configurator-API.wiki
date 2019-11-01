@@ -4,10 +4,10 @@ Etagair is able to manage localized text (text translation) in many languages.
 
 First stage is to define managed languages you want for your application.
 
-To have a localized text, in place of string use a TextCode.
+To have a localized text, in place of a string type property use a TextCode type property.
 For a TextCode, you have to create all localized text: one for each defined language.
 
-Property key can be a string (raw text) or a TextCode.
+Property key can be a string property (raw text) or a TextCode property.
 Property value can be: a string, a TextCode, .. more type will be added in next versions (image,...).
 
 With that you can translate all the property parts: key and value.
